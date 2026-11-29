@@ -1,6 +1,6 @@
 cask "graphait" do
-  version "0.7.14"
-  sha256 "58c1e3e99cf1a47eb0cfe278a699a8381a3aafcbe500e93fce5d996db130d1db"
+  version "0.8.0"
+  sha256 "76de25b66e229b949f359d570149053d897695e642b4709f550e95298bf70993"
 
   url "https://github.com/kotek-7/graphait/releases/download/v#{version}/graphait-#{version}-universal.dmg"
   name "Graphait"
